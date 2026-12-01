@@ -1,0 +1,69 @@
+# Kavishka Kalhara
+
+> 18-year-old full-stack developer, founder and robotics educator from Imaduwa, Sri Lanka, taking products from first idea to live on the internet.
+
+## Pages
+- [About](https://kavishka.getminutepage.com/about/)
+- [Projects](https://kavishka.getminutepage.com/projects/)
+- [CV (PDF)](https://kavishka.getminutepage.com/assets/Kavishka_Kalhara_CV.pdf)
+- [Contact](https://kavishka.getminutepage.com/contact/)
+
+## Projects
+- [English Genius](https://kavishka.getminutepage.com/projects/english-genius/): Offline-first, gamified English learning for Grade 1 to A/L students. Live site: https://englishgenius.lk
+- [MinutePage](https://kavishka.getminutepage.com/projects/minute-page/): Rapid web design, deployment and hosting for businesses and institutes. Live site: https://getminutepage.com
+- [CampusFlow](https://kavishka.getminutepage.com/projects/campusflow/): Automatic school timetables and attendance for Sri Lankan schools. Live site: https://campusflow.cc
+- [Kavi Tyre Trading](https://kavishka.getminutepage.com/projects/kavi-tyre-trading/): Digital transformation for a tyre and service business in Imaduwa. Live site: https://kavityretrading.lk
+- [EnerFab](https://kavishka.getminutepage.com/projects/enerfab/): Corporate website for a Sri Lankan biomass and green engineering company. Live site: https://enerfab.lk
+
+## Contact
+- WhatsApp: https://wa.me/94722816456
+- GitHub: https://github.com/wvkkalhara
+- Facebook: https://www.facebook.com/w.v.k.kalhara
+- Instagram: https://www.instagram.com/w.v.k.kalhara/
+
+## Project details
+
+### English Genius
+Many students study English rules at school but get little chance to practise using the language.
+- An offline-first Progressive Web App in English, Sinhala and Tamil.
+- Interactive 3D learning games, spaced-repetition vocabulary cards and multilingual dictionary search.
+- A daily speaking call and exam practice papers with marks.
+- A prepaid QR pass system and automated WhatsApp onboarding workflows.
+Tools: Progressive Web App, JavaScript, 3D web, WhatsApp automation
+
+### MinutePage
+Small businesses and institutes need fast, dependable websites without a long project.
+- Founded and launched the agency.
+- Low-latency client platforms on Cloudflare Workers, GitHub CI/CD workflows and Firebase Realtime Database.
+- Commercial work including the EnerFab corporate website and custom platforms for educational institutes.
+Tools: Cloudflare Workers, GitHub CI/CD, Firebase Realtime Database
+
+### CampusFlow
+Building clash-free timetables and covering absent teachers by hand takes a school a lot of time.
+- Clash-free automatic timetables built from teachers and subjects.
+- Attendance management, including fingerprint attendance and relief-teacher cover.
+- Automated testing workflows on GitHub.
+Tools: Firebase, Cloudflare edge services, GitHub Actions
+
+### Kavi Tyre Trading
+A local tyre business needed to be found online and to run sales, stock and loyalty in one place.
+- A custom point-of-sale, inventory management and QR membership loyalty system.
+- A tyre finder by size or vehicle.
+- Cloudflare DNS and email routing, technical SEO and formal trademark registration (Nice Classes 12 and 37).
+Tools: Point of sale, QR loyalty, Technical SEO, Cloudflare
+
+### EnerFab
+The company's older site was slow on mobile connections and did not show what its plants do.
+- A hand-built, search-optimised corporate website served from Cloudflare's edge.
+- A scroll-driven 3D walk-through of a biomass gasifier plant.
+- Pages for the company's engineering divisions with clear quote requests.
+Tools: 3D web UI, Technical SEO, Cloudflare
+
+## Education
+- G.C.E. A/L Physical Science (2026), Batemulla National School
+- G.C.E. O/L: 7 A's and 2 C's
+
+## Recognition
+- National Bronze Winner, Best School Entrepreneur 2025
+- District-Level Performance Award, People's BizTeen Challenge 2025
+- Merit Award, SLIIT CodeFest 2021 Junior Coding Contest (school team)

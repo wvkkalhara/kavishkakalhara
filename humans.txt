@@ -1,0 +1,9 @@
+/* TEAM */
+Developer: Kavishka Kalhara
+Location: Imaduwa, Sri Lanka
+GitHub: https://github.com/wvkkalhara
+
+/* SITE */
+Last update: 2026-12-01
+Language: English
+Built with: HTML, CSS, JavaScript
