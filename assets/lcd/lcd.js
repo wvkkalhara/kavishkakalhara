@@ -75,5 +75,24 @@ window.LCD = (() => {
     };
   }
 
-  return { hydrate, BLOCK, geometry: { DY, DW, DH, CW, RH } };
+  /* Build a new screen in JS (same geometry as the static drawings) and return it hydrated. */
+  let uid = 0;
+  function create(cols, rows) {
+    const NS = 'http://www.w3.org/2000/svg', id = 'cell-dyn' + (++uid);
+    const mk = (tag, attrs) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); return e; };
+    const svg = mk('svg', { class: 'lcd', 'data-cols': cols, 'data-rows': rows, 'aria-hidden': 'true', focusable: 'false',
+      viewBox: `0 0 ${n((cols - 1) * CW + 4 + DW)} ${n((rows - 1) * RH + 7 * DY + DH)}` });
+    let cell = '';
+    for (let cx = 0; cx < 5; cx++) for (let cy = 0; cy < 8; cy++) cell += `M${cx} ${n(cy * DY)}h${DW}v${DH}h-${DW}z`;
+    const defs = mk('defs', {}); defs.append(mk('path', { id, d: cell }));
+    const off = mk('g', { class: 'off' }), on = mk('g', { class: 'on' });
+    for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
+      off.append(mk('use', { href: '#' + id, x: c * CW, y: n(r * RH) }));
+      on.append(mk('path', { d: '' }));
+    }
+    svg.append(defs, off, on, mk('rect', { class: 'cur', width: 5 * DW, height: DH, x: 0, y: 0 }));
+    return hydrate(svg);
+  }
+
+  return { hydrate, create, BLOCK, geometry: { DY, DW, DH, CW, RH } };
 })();
