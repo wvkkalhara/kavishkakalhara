@@ -21,3 +21,30 @@ header.hero{overflow:clip}
 html{overflow-x:clip}
 @media (max-width:760px){.sec-head h2,.about h2{font-size:min(clamp(68px,10vw,164px),calc((100vw - 2 * var(--m)) / 5.6))!important}}
 .tools{padding-bottom:clamp(80px,8vw,128px)}
+
+/* case studies, stack lines, hero proof */
+.stack{margin:0;font-size:.82rem;letter-spacing:.02em;opacity:.78;line-height:1.5}
+.stack--hero{margin-top:12px;max-width:34em}
+.case{position:relative;z-index:3;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:3px;color:inherit}
+.case:hover{text-decoration-thickness:2px}
+html[data-design="midnight"] .case{color:#ff6a3d}
+html[data-design="midnight"] .project .stack{margin-top:10px}
+html[data-design="lcd"] .btn-case{background:transparent;color:inherit;border:2px solid currentColor;margin-top:10px}
+html[data-design="lcd"] .tile .stack{margin-top:10px}
+.hero-proof{margin:14px 0 0}
+.hero-proof a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-weight:700;font-size:.9rem;text-decoration:none;color:#11130d;background:#ffcb2d}
+@media(min-width:900px){.hero-proof{display:none}}
+@media(max-width:599px){
+  html[data-design="midnight"] .cover-right{display:flex!important;flex-direction:row;align-items:center;gap:10px;margin-top:14px;text-align:left;position:static}
+  html[data-design="midnight"] .cover-right strong{font-size:15px!important;letter-spacing:.02em;line-height:1.1}
+  html[data-design="midnight"] .cover-right strong br{display:none}
+  html[data-design="midnight"] .cover-right .all{display:none}
+  html[data-design="midnight"] .cover-right .what{font-size:13px}
+}
+
+.stack--hero{display:block}
+.ghlink{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:10px 4px;margin:-10px 0}
+html[data-design="midnight"] .where .stack{margin-top:10px;font-size:13.5px;color:var(--bone-2)}
+@media (max-width:959px),(max-aspect-ratio:6/5){.hero{--block:300px}}
+@media (min-width:600px) and (max-width:959px),(min-width:600px) and (max-aspect-ratio:6/5){.hero{--block:314px}}
+@media (max-width:959px) and (max-height:720px),(max-aspect-ratio:6/5) and (max-height:720px){.hero{--block:196px}}

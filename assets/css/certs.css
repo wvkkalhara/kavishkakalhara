@@ -49,3 +49,14 @@ dialog.cert-view{margin:auto;max-height:calc(100dvh - 24px)}
 .cert-dl{min-height:44px}
 
 .cy-multi{font-size:clamp(1.5rem,2.6vw,2.4rem);line-height:1.05}
+
+@media(max-width:620px){
+  .cert-years:not(.rail) .cert-year{grid-template-columns:1fr}
+  .cert-years:not(.rail) .cy{position:static;font-size:2rem}
+  .cert-years:not(.rail) .cert-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .cert-years:not(.rail) .cert img{aspect-ratio:3/4;object-fit:cover}
+  .cert-years:not(.rail) .cert-meta{padding:8px 10px 4px}
+  .cert-years:not(.rail) .cert-meta b{font-size:.88rem}
+  .cert-years:not(.rail) .cert-meta small{font-size:.74rem}
+  .cert-years:not(.rail) .cert-dl{display:none}
+}
