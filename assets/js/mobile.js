@@ -43,12 +43,20 @@
   }
 
   /* rails: a small counter above each swipe row */
-  $$('.projects, .mosaic').forEach(rail => {
+  $$('.projects, .mosaic, .certs-s .cert-years').forEach(rail => {
     const kids = [...rail.children]; if (kids.length < 2) return;
     const hint = document.createElement('p'); hint.className = 'rail-hint'; hint.innerHTML = 'Swipe for more <b>1 / ' + kids.length + '</b>';
     hint.hidden = !small.matches; rail.parentNode.insertBefore(hint, rail);
     const b = $('b', hint);
-    const upd = () => { const w = kids[0].getBoundingClientRect().width + 14; b.textContent = Math.min(kids.length, Math.round(rail.scrollLeft / w) + 1) + ' / ' + kids.length; };
+    const isCert = rail.classList.contains('cert-years');
+    const cards = isCert ? $$('.cert', rail) : kids;
+    const upd = () => {
+      const w = cards[0].getBoundingClientRect().width + 14; const idx = Math.min(cards.length - 1, Math.round(rail.scrollLeft / w));
+      b.textContent = (idx + 1) + ' / ' + cards.length;
+      if (!isCert && small.matches) rail.style.height = (cards[idx].offsetHeight + 24) + 'px';
+    };
+    small.addEventListener?.('change', () => { if (!small.matches) rail.style.height = ''; else upd(); });
+    setTimeout(upd, 600);
     rail.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
     small.addEventListener?.('change', () => { hint.hidden = !small.matches; });
   });

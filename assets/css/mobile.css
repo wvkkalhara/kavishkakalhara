@@ -90,3 +90,32 @@
   .mbar button{background:transparent}
   html[data-design="lcd"] .mosaic{margin-inline:0!important;padding-inline:0!important;scroll-padding-inline:0}
 }
+
+/* review round 1 fixes */
+@media (max-width:760px){
+  html.has-mbar body{padding-bottom:0}
+  html.has-mbar .site-foot{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+  .mbar:not(.on){visibility:hidden;transition:transform .35s cubic-bezier(.16,1,.3,1),visibility 0s linear .35s}
+  .mbar.on{visibility:visible;transition-delay:0s}
+  .projects>*,.mosaic>*{flex:0 0 min(78vw,420px)!important}
+  @keyframes railin{from{transform:scale(.96);opacity:.75}to{transform:none;opacity:1}}
+  .projects,.mosaic{transition:height .3s ease}
+  html[data-design="lcd"] .work .rail-hint{color:#f5f4ec;opacity:1}
+  html[data-design="lcd"] .certs-s .rail-hint{color:#11130d;opacity:1}
+  /* one swipe row for every certificate, with the years as flags */
+  .certs-s .cert-years,.cert-years.rail{display:flex!important;flex-wrap:nowrap;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:16px;margin-inline:-16px;padding:6px 16px 14px;align-items:flex-start;scrollbar-width:none;overscroll-behavior-x:contain}
+  .certs-s .cert-years::-webkit-scrollbar{display:none}
+  .certs-s .cert-year:not([hidden]){display:contents}
+  .certs-s .cert-grid{display:contents!important}
+  .certs-s .cy{flex:0 0 auto;align-self:center;scroll-snap-align:start;font-size:2.2rem;padding:0 4px}
+  .certs-s .cy-multi{font-size:1.1rem;max-width:4.5em;white-space:normal}
+  .certs-s .cert,.certs-s .cert.feat{flex:0 0 min(64vw,290px)}
+  /* Midnight top bar: the menu carries the rest */
+  html[data-design="midnight"] .top nav a[href="#about"],html[data-design="midnight"] .top nav a[href="#contact"],html[data-design="midnight"] .top nav .design-switch--top{display:none}
+  html[data-design="midnight"] .top nav{gap:8px}
+  /* menu fits one screen */
+  .ms-links a{min-height:52px;font-size:clamp(2rem,10vw,2.8rem)!important}
+  .ms-quick{grid-template-columns:repeat(3,1fr)}
+  .ms-quick{position:sticky;bottom:0;background:inherit;padding:10px 0;margin-top:14px}
+  .replay,.certs-s .cert-dl{min-height:44px}
+}

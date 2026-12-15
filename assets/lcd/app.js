@@ -807,6 +807,7 @@
   /* ---------------------------------------------------------------- footer: how far you came */
   feature(() => {
     const line = $('.travelled');
+    if (!line) return;
     const figure = $('b', line);
     let queued = false;
     /* the length of the whole scroll from the first screen to here, in CSS centimetres */

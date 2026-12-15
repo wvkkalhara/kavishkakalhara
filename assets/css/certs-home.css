@@ -21,7 +21,7 @@ html[data-design="midnight"] .certs-head h2{font-family:var(--display);font-weig
 html[data-design="midnight"] .cert{border-radius:12px;overflow:hidden;box-shadow:0 0 0 1px #2a2523}
 html[data-design="midnight"] .cert.feat{box-shadow:0 0 0 2px #ff6a3d}
 html[data-design="midnight"] .cbtn,html[data-design="midnight"] .cert-filters button{border-radius:999px}
-html[data-design="lcd"] .certs-s{background:#2fc6ea;margin-top:clamp(72px,8vw,120px);padding-bottom:clamp(56px,6vw,96px)}
+html[data-design="lcd"] .certs-s{background:#2fc6ea;margin-top:0;padding-top:clamp(56px,6vw,96px);padding-bottom:clamp(56px,6vw,96px)}
 html[data-design="lcd"] .certs-head h2{font-family:inherit;font-weight:800;letter-spacing:-.04em}
 html[data-design="lcd"] .cert{background:#f5f4ec}
 html[data-design="lcd"] .cert.feat{background:#ffcb2d}
@@ -85,8 +85,21 @@ html[data-design="midnight"] .certs-s.spot .cert>a:first-child::after{background
 /* LCD: the newest two years run full width, the older years pair up so no corner stays empty */
 @media(min-width:1200px){
   html[data-design="lcd"] .cert-years{grid-template-columns:1fr 1fr;gap:44px 48px}
-  html[data-design="lcd"] .cert-year{grid-template-columns:4.4rem minmax(0,1fr)}
+  html[data-design="lcd"] .cert-year{grid-template-columns:5.6rem minmax(0,1fr)}
   html[data-design="lcd"] .cert-year:nth-child(-n+2){grid-column:1/-1;grid-template-columns:minmax(5.5rem,9rem) minmax(0,1fr)}
+  html[data-design="lcd"] .cert-year:nth-child(-n+2) .cert-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
   html[data-design="lcd"] .cert-year:nth-child(n+3) .cert-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
-  html[data-design="lcd"] .cert-year:nth-child(n+3) .cy{font-size:clamp(2.4rem,3.6vw,3.6rem)}
+  html[data-design="lcd"] .cert-year:nth-child(n+3) .cy{font-size:clamp(2.2rem,3.2vw,3.2rem)}
+  html[data-design="lcd"] .cert-year:nth-child(n+3) .cert-grid{padding-left:8px}
 }
+
+/* LCD: a closing tile that fills the last half-row, and only while nothing is filtered out */
+.cert-fill{display:none}
+@media(min-width:1200px){
+  html[data-design="lcd"] .cert-fill:nth-child(even){display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:18px;background:#ff8cb6;color:#11130d;padding:clamp(24px,3vw,44px);margin-top:30px}
+  html[data-design="lcd"] .cert-fill p{margin:0;font-weight:800;font-size:clamp(1.8rem,3vw,3rem);line-height:1;letter-spacing:-.03em}
+  html[data-design="lcd"] .cert-years:has(.cert-year[hidden]) .cert-fill{display:none}
+}
+
+.certs-s.board .cy{position:relative;z-index:2}
+.thread path{stroke-opacity:.5}

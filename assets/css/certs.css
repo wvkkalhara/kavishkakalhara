@@ -3,7 +3,7 @@
 .cert-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
 .cert-filters button{min-height:44px;padding:0 18px;border:2px solid var(--c-ink);color:var(--c-ink);font:600 15px/1 inherit;background:transparent;cursor:pointer}
 .cert-filters button[aria-pressed="true"]{background:var(--c-ink);color:var(--c-bg)}
-.cert-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:18px;align-items:start}
+.cert-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:18px;align-items:start}
 .cert{position:relative;background:var(--c-panel);display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.16,1,.3,1)}
 .cert:hover{transform:translateY(-5px)}
 .cert[hidden]{display:none}
@@ -25,12 +25,27 @@ dialog.cert-view::backdrop{background:rgba(0,0,0,.82)}
 
 /* a timeline: one row per year */
 .cert-years{display:grid;gap:clamp(34px,5vw,70px)}
-.cert-year{display:grid;grid-template-columns:minmax(5.5rem,9rem) minmax(0,1fr);gap:18px clamp(16px,2.4vw,36px);align-items:start}
+.cert-year{display:grid;grid-template-columns:clamp(150px,14vw,210px) minmax(0,1fr);gap:18px clamp(16px,2.4vw,36px);align-items:start}
 .cert-year[hidden]{display:none}
-.cy{position:sticky;top:76px;font-size:clamp(2.4rem,5.6vw,5.2rem);line-height:.9;font-weight:900;letter-spacing:-.04em;color:var(--c-ink);margin:0;font-variant-numeric:tabular-nums;opacity:.9}
+.cy{white-space:nowrap;position:sticky;top:76px;font-size:clamp(2.2rem,4.4vw,4.2rem);line-height:.9;font-weight:900;letter-spacing:-.04em;color:var(--c-ink);margin:0;font-variant-numeric:tabular-nums;opacity:.9}
 @media(max-width:760px){.cert-year{grid-template-columns:1fr}.cy{position:static}}
 
 /* the viewer sits above the custom pointer, so the system cursor must show while it is open */
 html.dlg-open,html.dlg-open *,html:has(dialog[open]),html:has(dialog[open]) *{cursor:auto!important}
 html.dlg-open dialog a,html.dlg-open dialog button,html:has(dialog[open]) dialog a,html:has(dialog[open]) dialog button{cursor:pointer!important}
 html.dlg-open .cx-dot,html.dlg-open .cx-ring,html.dlg-open .cx-tag,html.dlg-open .cursor,html.dlg-open .ping{opacity:0!important}
+
+dialog.cert-view{margin:auto;max-height:calc(100dvh - 24px)}
+.cert-meta small b{font-weight:600}
+@media(max-width:760px){
+  dialog.cert-view{width:100vw;max-width:100vw;height:100dvh;max-height:100dvh;margin:0}
+  .cert-view .cv-body{display:flex;flex-direction:column;min-height:100%}
+  .cert-view img{max-height:54dvh;width:100%;object-fit:contain}
+  .cert-view .cv-info{padding:16px 16px 0;flex:1;gap:8px}
+  .cert-view h3{font-size:1.3rem}
+  .cert-view .cv-actions{position:sticky;bottom:0;background:var(--c-bg);padding:12px 0 calc(12px + env(safe-area-inset-bottom));margin-top:auto}
+  .cert-view .cv-actions a,.cert-view .cv-actions button{min-height:48px;flex:1 1 40%;justify-content:center}
+}
+.cert-dl{min-height:44px}
+
+.cy-multi{font-size:clamp(1.5rem,2.6vw,2.4rem);line-height:1.05}
