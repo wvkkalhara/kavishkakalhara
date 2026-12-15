@@ -1,0 +1,2 @@
+/* pages other than the two home pages: follow the LCD backlight choice */
+(()=>{const r=document.documentElement;addEventListener('storage',e=>{if(e.key==='kk-backlight'&&e.newValue)r.dataset.theme=e.newValue});const f=document.querySelector('form.msg');if(f)f.addEventListener('submit',e=>{e.preventDefault();const m=f.querySelector('textarea').value.trim();location.href=f.dataset.kind==='mail'?f.dataset.to+'?subject='+encodeURIComponent('Hello Kavishka')+'&body='+encodeURIComponent(m):f.dataset.to+'?text='+encodeURIComponent(m||'Hello Kavishka')})})();

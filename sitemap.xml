@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://kavishka.getminutepage.com/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/photos/hero-studio.jpg</image:loc></image:image></url>
-  <url><loc>https://kavishka.getminutepage.com/about/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/photos/hero-studio.jpg</image:loc></image:image></url>
+  <url><loc>https://kavishka.getminutepage.com/</loc><lastmod>2026-12-01</lastmod><priority>1.0</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/img/hero-studio.webp</image:loc></image:image></url>
+  <url><loc>https://kavishka.getminutepage.com/about/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/img/hero-studio.webp</image:loc></image:image></url>
   <url><loc>https://kavishka.getminutepage.com/projects/</loc><lastmod>2026-12-01</lastmod><priority>0.9</priority></url>
-  <url><loc>https://kavishka.getminutepage.com/projects/english-genius/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/shots/englishgenius.jpg</image:loc></image:image></url>
-  <url><loc>https://kavishka.getminutepage.com/projects/minute-page/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/shots/minutepage.jpg</image:loc></image:image></url>
-  <url><loc>https://kavishka.getminutepage.com/projects/campusflow/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/shots/campusflow.jpg</image:loc></image:image></url>
-  <url><loc>https://kavishka.getminutepage.com/projects/kavi-tyre-trading/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/shots/kavityre.jpg</image:loc></image:image></url>
-  <url><loc>https://kavishka.getminutepage.com/projects/enerfab/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/shots/enerfab.jpg</image:loc></image:image></url>
+  <url><loc>https://kavishka.getminutepage.com/projects/english-genius/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/img/englishgenius.webp</image:loc></image:image></url>
+  <url><loc>https://kavishka.getminutepage.com/projects/minute-page/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/img/minutepage.webp</image:loc></image:image></url>
+  <url><loc>https://kavishka.getminutepage.com/projects/campusflow/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/img/campusflow.webp</image:loc></image:image></url>
+  <url><loc>https://kavishka.getminutepage.com/projects/kavi-tyre-trading/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/img/kavityre.webp</image:loc></image:image></url>
+  <url><loc>https://kavishka.getminutepage.com/projects/enerfab/</loc><lastmod>2026-12-01</lastmod><priority>0.7</priority><image:image><image:loc>https://kavishka.getminutepage.com/assets/img/enerfab.webp</image:loc></image:image></url>
   <url><loc>https://kavishka.getminutepage.com/cv/</loc><lastmod>2026-12-01</lastmod><priority>0.8</priority></url>
   <url><loc>https://kavishka.getminutepage.com/contact/</loc><lastmod>2026-12-01</lastmod><priority>0.6</priority></url>
 </urlset>
