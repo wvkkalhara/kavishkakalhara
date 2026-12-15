@@ -22,7 +22,8 @@
     q('.cv-issuer').textContent = a.dataset.year + ', ' + a.dataset.issuer; q('.cv-detail').textContent = a.dataset.detail;
     const d = q('.dl'); d.href = a.href; d.setAttribute('download', 'Kavishka_Kalhara_' + a.dataset.cert + '.jpg');
   }
-  grid.addEventListener('click', e => { const a = e.target.closest('a[data-cert]'); if (!a || e.ctrlKey || e.metaKey) return; e.preventDefault(); show(visible().indexOf(a.closest('.cert'))); if (!dlg.open) dlg.showModal(); });
+  grid.addEventListener('click', e => { const a = e.target.closest('a[data-cert]'); if (!a || e.ctrlKey || e.metaKey) return; e.preventDefault(); show(visible().indexOf(a.closest('.cert'))); if (!dlg.open) { dlg.showModal(); document.documentElement.classList.add('dlg-open'); } });
+  dlg.addEventListener('close', () => document.documentElement.classList.remove('dlg-open'));
   dlg.addEventListener('click', e => { if (e.target === dlg || e.target.closest('[data-close]')) dlg.close(); if (e.target.closest('[data-prev]')) show(cur - 1); if (e.target.closest('[data-next]')) show(cur + 1); });
   dlg.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(cur - 1); if (e.key === 'ArrowRight') show(cur + 1); });
 

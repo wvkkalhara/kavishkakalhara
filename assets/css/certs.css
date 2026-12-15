@@ -29,3 +29,8 @@ dialog.cert-view::backdrop{background:rgba(0,0,0,.82)}
 .cert-year[hidden]{display:none}
 .cy{position:sticky;top:76px;font-size:clamp(2.4rem,5.6vw,5.2rem);line-height:.9;font-weight:900;letter-spacing:-.04em;color:var(--c-ink);margin:0;font-variant-numeric:tabular-nums;opacity:.9}
 @media(max-width:760px){.cert-year{grid-template-columns:1fr}.cy{position:static}}
+
+/* the viewer sits above the custom pointer, so the system cursor must show while it is open */
+html.dlg-open,html.dlg-open *,html:has(dialog[open]),html:has(dialog[open]) *{cursor:auto!important}
+html.dlg-open dialog a,html.dlg-open dialog button,html:has(dialog[open]) dialog a,html:has(dialog[open]) dialog button{cursor:pointer!important}
+html.dlg-open .cx-dot,html.dlg-open .cx-ring,html.dlg-open .cx-tag,html.dlg-open .cursor,html.dlg-open .ping{opacity:0!important}
