@@ -536,7 +536,10 @@
         try { setup(); } catch (err) { fail(); }
       }, fail);
     };
-    doc.head.appendChild(data);
+    /* the 150 KB of lighting data is a bonus: fetch it once the page itself has finished loading */
+    var fetchData = function () { doc.head.appendChild(data); };
+    var later = function () { (window.requestIdleCallback || function (fn) { window.setTimeout(fn, 200); })(fetchData); };
+    if (doc.readyState === 'complete') later(); else window.addEventListener('load', later);
     return api;
   }
 
