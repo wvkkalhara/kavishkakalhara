@@ -60,3 +60,18 @@ dialog.cert-view{margin:auto;max-height:calc(100dvh - 24px)}
   .cert-years:not(.rail) .cert-meta small{font-size:.74rem}
   .cert-years:not(.rail) .cert-dl{display:none}
 }
+
+/* phone polish: equal card heights, whole certificate visible, finished buttons */
+.cert-grid{align-items:stretch}
+.cert{height:100%}
+.cert-meta{flex:1}
+.cert img{object-fit:contain;object-position:center;background:var(--c-panel,#111)}
+html[data-design="midnight"] .cert-filters button{border-radius:999px}
+@media (max-width:760px){
+.cert-filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cert-filters button{padding:0 8px}
+.cert-meta small{font-size:.82rem}
+.cert-view .cv-actions a,.cert-view .cv-actions button{justify-content:center;text-align:center;line-height:1.15;padding:0 12px;min-height:52px}
+html[data-design="midnight"] .cert-view .cv-actions a,html[data-design="midnight"] .cert-view .cv-actions button{border-radius:999px}
+.cert-view .cv-info{flex:0 0 auto}
+}

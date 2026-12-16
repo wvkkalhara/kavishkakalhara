@@ -119,3 +119,23 @@
   .ms-quick{position:sticky;bottom:0;background:inherit;padding:10px 0;margin-top:14px}
   .replay,.certs-s .cert-dl{min-height:44px}
 }
+
+/* phone polish, home pages */
+@media (max-width:760px){
+.certs-s .cert-year:not(:has(.cert:not([hidden]))){display:none!important}
+.certs-s .cert-years{align-items:stretch}
+.certs-s .cert-year .cy{align-self:center}
+.certs-s .cert img{aspect-ratio:4/3;object-fit:contain;background:#141110}
+.certs-s .cert-meta small{font-size:14px}
+.certs-s .cert-meta{min-height:6.2em}
+.ms-head{position:sticky;top:0;z-index:3;margin-inline:-20px;padding:14px 20px 8px;background:#0b0908}
+html[data-design="lcd"] .ms-head{background:#a9cc2b}
+html[data-design="midnight"] .ms-head button{border-radius:999px}
+.ms-quick{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.ms-quick a{padding:0 8px}
+.contact .copy,.contact [data-copy]{width:100%;justify-content:center}
+.certs-s .cbtn{display:flex;width:100%;justify-content:center}
+.rail-hint{padding-inline:20px;margin-bottom:12px}
+.projects,.mosaic{transition:none!important}
+html[data-design="lcd"] .msheet .ms-dl a,html[data-design="lcd"] .msheet .ms-more a,html[data-design="lcd"] .msheet .ms-more button{background:#a9cc2b}
+}

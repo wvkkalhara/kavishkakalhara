@@ -49,14 +49,18 @@
     hint.hidden = !small.matches; rail.parentNode.insertBefore(hint, rail);
     const b = $('b', hint);
     const isCert = rail.classList.contains('cert-years');
-    const cards = isCert ? $$('.cert', rail) : kids;
+    const all = isCert ? $$('.cert', rail) : kids;
+    const vis = () => (isCert ? all.filter(c => c.offsetParent) : all);
+    let cards = vis();
     const upd = () => {
+      cards = vis(); if (!cards.length) return;
       const w = cards[0].getBoundingClientRect().width + 14; const idx = Math.min(cards.length - 1, Math.round(rail.scrollLeft / w));
       b.textContent = (idx + 1) + ' / ' + cards.length;
       if (!isCert && small.matches) { const h = (cards[idx].offsetHeight + 24) + 'px'; if (rail.style.height !== h) rail.style.height = h; }
     };
     small.addEventListener?.('change', () => { if (!small.matches) rail.style.height = ''; else upd(); });
     setTimeout(upd, 600);
+    if (isCert) document.addEventListener('click', e => { if (e.target.closest('.cert-filters button')) setTimeout(() => { rail.scrollLeft = 0; upd(); }, 60); });
     /* the card can change height after this runs (fonts arrive, text size, rotation): follow it so no empty gap is left under it */
     if (!isCert) {
       if (document.fonts && document.fonts.ready) document.fonts.ready.then(upd);

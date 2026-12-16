@@ -947,3 +947,17 @@ html.cursor-on input[type="range"] { cursor: ew-resize !important; }
   .hero { min-height: 0; }
   .pings, .peek, .preview, .cx { display: none !important; }
 }
+
+/* phone polish, LCD */
+@media (max-width:760px){
+.tile--kv .fact{grid-template-columns:1fr;row-gap:10px;align-items:start}
+.tile--kv .fact-cap{margin:0;text-wrap:balance}
+.tile > .btn-visit{align-self:stretch;justify-content:space-between;margin-top:16px;white-space:nowrap;font-size:clamp(14px,4.2vw,17px);letter-spacing:-.01em;padding-inline:14px}
+.tile .stack{font-size:14px;color:rgb(17 19 13 / .86);opacity:1}
+.hero-proof,.hero-open{text-wrap:balance}
+#about{margin-top:-1px;padding-top:calc(var(--section) + 1px)}
+.cert-years{padding-bottom:0}
+.certs-s{padding-bottom:40px}
+.about-photo::before{top:150px}
+.contact .lcd-note,.contact .lcd{width:100%;margin-inline:0}
+}

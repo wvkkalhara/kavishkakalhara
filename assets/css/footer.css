@@ -65,3 +65,5 @@ html[data-design="lcd"] .glance b{color:#11130d}
 .sf-lcd [data-foot-lcd][hidden]{display:none}
 .sf-lcd [data-foot-lcd] .lcd{display:block;width:100%;height:auto}
 @media(prefers-reduced-motion:reduce){.sf-led span{animation:none}.sf-btn{transition:none}}
+
+@media (max-width:760px){.sf-cols{grid-template-columns:1fr 1fr;gap:26px 16px}.sf-cols a{font-size:15px}}

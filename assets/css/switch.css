@@ -68,3 +68,11 @@ img.kk-in{animation:kk-in .5s ease-out}
 
 /* phones: the dark gap between the last work card and the next section was far larger than the content needed */
 @media (max-width:760px){html[data-design="midnight"] .recog{margin-top:20px}html[data-design="midnight"] .projects{padding-bottom:4px}}
+
+/* phone polish, all pages */
+.kk-pill{width:max-content}
+.kk-pill button{min-height:44px;padding:0 18px;font-size:14px}
+.design-switch--top{min-height:44px}
+@media (hover:none){.lift{display:none!important}.project.has-lift.lit .shot{--bri:.98;--sat:1}}
+@media (max-width:760px){p,li,.what{text-wrap:pretty}h2,h3,.role{text-wrap:balance}.case{min-height:46px}.ghlink{display:inline-block;padding:12px 4px;margin:-12px -4px}.replay{min-height:48px}}
+@media (max-width:760px) and (max-height:660px){.hero .role{margin-top:18px}.cover-right{grid-template-columns:1fr;gap:4px}.cover-right .what{white-space:normal;text-wrap:balance}}

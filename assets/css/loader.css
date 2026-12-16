@@ -45,4 +45,5 @@ html.kk-load[data-design=lcd]{background:var(--lcd,#a9cd2c)}
 /* the page behind waits (animations paused) until the curtain opens, so its entrance is seen */
 html.kk-load:not(.kk-go) body > :not(.kk-loader),html.kk-load:not(.kk-go) body > :not(.kk-loader) *,html.kk-load:not(.kk-go) body > :not(.kk-loader) *::before,html.kk-load:not(.kk-go) body > :not(.kk-loader) *::after{animation-play-state:paused!important}
 @media (max-width:480px){.kk-loader.kk-mid .kkl-role{letter-spacing:.14em;font-size:11.5px}.kk-loader.kk-mid .kkl-kicker{letter-spacing:.24em}}
+@media (max-width:340px){.kk-loader .kkl-role,.kk-loader .kkl-cap{white-space:nowrap;font-size:10px;letter-spacing:.1em}}
 @media (prefers-reduced-motion:reduce){.kk-load .kk-loader{display:none}.kk-load{overflow:auto}}
