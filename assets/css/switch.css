@@ -65,3 +65,6 @@ img.kk-in{animation:kk-in .5s ease-out}
 
 /* the case-study link and the live-site link were touching on phones */
 .info-body .case{margin-right:22px}.info-body .case + .visit{margin-top:0}
+
+/* phones: the dark gap between the last work card and the next section was far larger than the content needed */
+@media (max-width:760px){html[data-design="midnight"] .recog{margin-top:20px}html[data-design="midnight"] .projects{padding-bottom:4px}}
