@@ -53,10 +53,17 @@
     const upd = () => {
       const w = cards[0].getBoundingClientRect().width + 14; const idx = Math.min(cards.length - 1, Math.round(rail.scrollLeft / w));
       b.textContent = (idx + 1) + ' / ' + cards.length;
-      if (!isCert && small.matches) rail.style.height = (cards[idx].offsetHeight + 24) + 'px';
+      if (!isCert && small.matches) { const h = (cards[idx].offsetHeight + 24) + 'px'; if (rail.style.height !== h) rail.style.height = h; }
     };
     small.addEventListener?.('change', () => { if (!small.matches) rail.style.height = ''; else upd(); });
     setTimeout(upd, 600);
+    /* the card can change height after this runs (fonts arrive, text size, rotation): follow it so no empty gap is left under it */
+    if (!isCert) {
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(upd);
+      addEventListener('load', upd);
+      addEventListener('resize', upd, { passive: true });
+      if (window.ResizeObserver) { const ro = new ResizeObserver(() => requestAnimationFrame(upd)); cards.forEach(c => ro.observe(c)); }
+    }
     rail.addEventListener('scroll', () => requestAnimationFrame(upd), { passive: true });
     small.addEventListener?.('change', () => { hint.hidden = !small.matches; });
   });

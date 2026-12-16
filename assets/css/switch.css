@@ -62,3 +62,6 @@ img.kk-in{animation:kk-in .5s ease-out}
 .kk-bar{position:fixed;top:0;left:0;height:3px;width:0;z-index:10000;background:#ff6a3d;box-shadow:0 0 8px #ff6a3d;pointer-events:none}
 .kk-bar.go{width:88%;transition:width 6s cubic-bezier(.1,.7,.2,1)}
 @media (prefers-reduced-motion:reduce){@view-transition{navigation:none}img.kk-wait,img.kk-in{animation:none}}
+
+/* the case-study link and the live-site link were touching on phones */
+.info-body .case{margin-right:22px}.info-body .case + .visit{margin-top:0}
