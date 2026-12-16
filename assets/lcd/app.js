@@ -227,7 +227,8 @@
           if (scope) { const s = sensorPoint(); scope.wave(s.x, s.y, .75); }
         }
       };
-      setTimeout(type, 420);
+      if (root.classList.contains('kk-go') || !root.classList.contains('kk-load')) setTimeout(type, 420);
+      else window.addEventListener('kk-loader-out', () => setTimeout(type, 420), { once: true });
     } else {
       render();
     }

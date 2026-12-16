@@ -25,7 +25,7 @@ section{margin-top:64px}
 .tag{font-size:.9rem;font-weight:600;color:var(--muted)}
 .crumbs{font-size:.95rem;color:var(--muted);margin-bottom:18px}.crumbs a{display:inline-block;padding:6px 0}
 .btn{display:inline-flex;align-items:center;min-height:54px;padding:0 28px;background:var(--btn);color:var(--onhot);border:2px solid var(--btn);border-radius:999px;font-weight:700;text-decoration:none;margin:0 10px 10px 0;transition:transform .14s}
-[data-design="lcd"] .btn{border-radius:0}.btn:hover{color:var(--onhot);transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+button.btn{font-family:inherit;font-size:inherit}[data-design="lcd"] .btn{border-radius:0}.btn:hover{color:var(--onhot);transform:translateY(-2px)}.btn:active{transform:scale(.97)}
 .btn:not(.hot){background:transparent;color:var(--ink);border-color:var(--ink)}.btn:not(.hot):hover{color:var(--ink)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:30px}
 .card{background:var(--panel);overflow:hidden;text-decoration:none;color:var(--text);border-radius:14px;display:block;transition:transform .25s}[data-design="lcd"] .card{border-radius:0}

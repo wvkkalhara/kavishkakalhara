@@ -556,6 +556,7 @@
     var REST = { x: -0.6, y: -0.3 };
     var INTRO = 2300;
     var born = performance.now();
+    if (root.classList.contains('kk-load')) window.addEventListener('kk-loader-out', function () { born = performance.now(); start(); }, { once: true });
     var pointer = null;               /* where the light is held, in client pixels */
     var holdTimer = 0, raf = 0, last = born, onScreen = true, lampLit = false;
     var cur = { lx: -1.3, ly: -0.22, px: 0, py: 0, s: window.scrollY, gx: 0, gy: 0, gr: 1, ax: 0, ay: 0 };

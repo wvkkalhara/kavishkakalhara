@@ -1,7 +1,7 @@
 :root{--c-ink:var(--ink,#fff);--c-bg:var(--bg,#000);--c-panel:var(--panel,#1b1b1b);--c-btn:var(--btn,#fff);--c-onhot:var(--onhot,#000);--c-muted:var(--muted,#aaa)}
 /* certificate wall: works in every design through the shared colour variables */
 .cert-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
-.cert-filters button{min-height:44px;padding:0 18px;border:2px solid var(--c-ink);color:var(--c-ink);font:600 15px/1 inherit;background:transparent;cursor:pointer}
+.cert-filters button{min-height:44px;padding:0 18px;border:2px solid var(--c-ink);color:var(--c-ink);font-family:inherit;font-weight:600;font-size:15px;line-height:1;background:transparent;cursor:pointer}
 .cert-filters button[aria-pressed="true"]{background:var(--c-ink);color:var(--c-bg)}
 .cert-grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:18px;align-items:start}
 .cert{position:relative;background:var(--c-panel);display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.16,1,.3,1)}

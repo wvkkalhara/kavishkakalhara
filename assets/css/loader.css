@@ -1,0 +1,48 @@
+/* Opening screen: shown once per visit on the two home pages (loader.js removes it). Never shown without JavaScript or with reduced motion. */
+.kk-loader{display:none}
+.kk-load{overflow:hidden;scrollbar-gutter:stable}
+html.kk-load[data-design=lcd]{background:var(--lcd,#a9cd2c)}
+.kk-load .kk-loader{display:grid;place-items:center;position:fixed;inset:0;z-index:100000;overflow:hidden;cursor:progress;-webkit-user-select:none;user-select:none}
+.kk-loader .kkl-panel{position:absolute;left:0;right:0;height:50.2%;transition:transform .85s cubic-bezier(.76,0,.24,1)}
+.kk-loader .kkl-top{top:0}.kk-loader .kkl-bot{bottom:0}
+.kk-loader .kkl-core{position:relative;z-index:1;width:min(92vw,980px);display:grid;gap:clamp(14px,3.4vh,28px);justify-items:center;text-align:center}
+.kk-loader.kk-out .kkl-top{transform:translateY(-101%)}
+.kk-loader.kk-out .kkl-bot{transform:translateY(101%)}
+.kk-loader.kk-out .kkl-core{opacity:0;transform:scale(1.04);transition:opacity .35s ease,transform .6s ease}
+.kk-loader.kk-out{pointer-events:none}
+@keyframes kkl-up{to{transform:none}}
+@keyframes kkl-fade{to{opacity:1}}
+@keyframes kkl-blink{50%{opacity:0}}
+
+/* ---------- Midnight ---------- */
+.kk-loader.kk-mid .kkl-panel{background:#0b0908}
+.kk-loader.kk-mid{color:#efe8dc;font-family:"Schibsted Grotesk",system-ui,sans-serif}
+.kk-loader.kk-mid::before{content:"";position:absolute;inset:0;z-index:0;background:radial-gradient(closest-side at 50% 46%,rgba(255,106,61,.20),transparent 70%);opacity:0;animation:kkl-fade 1.4s .2s ease forwards}
+.kk-loader.kk-mid .kkl-kicker{font-size:clamp(11px,1.9vw,13px);letter-spacing:.32em;text-transform:uppercase;color:#a0968a;opacity:0;animation:kkl-fade .8s .15s ease forwards}
+.kk-loader.kk-mid .kkl-name{font:900 clamp(56px,min(21vw,28vh),232px)/.84 "Big Shoulders Display","Bahnschrift Condensed","Arial Narrow",sans-serif;letter-spacing:.005em;text-transform:uppercase;margin:0}
+.kk-loader.kk-mid .kkl-line{display:block;overflow:hidden;padding:.04em 0 .02em}
+.kk-loader.kk-mid .kkl-line i{display:inline-block;font-style:normal;transform:translateY(108%);animation:kkl-up .8s cubic-bezier(.2,.85,.2,1) forwards;animation-delay:calc(var(--i)*55ms + 160ms)}
+.kk-loader.kk-mid .kkl-line + .kkl-line i{color:#ff6a3d}
+.kk-loader.kk-mid .kkl-role{font-size:clamp(12px,2.3vw,15px);letter-spacing:.24em;text-transform:uppercase;color:#c6bcaf;opacity:0;animation:kkl-fade .8s .95s ease forwards}
+.kk-loader.kk-mid .kkl-meter{width:min(78vw,420px);display:grid;gap:10px;opacity:0;animation:kkl-fade .6s .7s ease forwards}
+.kk-loader.kk-mid .kkl-track{height:2px;background:rgba(239,232,220,.16);overflow:hidden;border-radius:2px}
+.kk-loader.kk-mid .kkl-fill{display:block;height:100%;width:100%;background:#ff6a3d;transform-origin:0 50%;transform:scaleX(0);box-shadow:0 0 14px #ff6a3d}
+.kk-loader.kk-mid .kkl-meta{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#a0968a;font-variant-numeric:tabular-nums}
+
+/* ---------- LCD ---------- */
+.kk-loader.kk-lcd .kkl-panel{background:var(--lcd,#a9cd2c)}
+.kk-loader.kk-lcd{color:var(--lcd-ink,#14200a);font-family:ui-monospace,"Cascadia Mono",Consolas,"Courier New",monospace}
+.kk-loader.kk-lcd .kkl-screen{display:grid;gap:clamp(6px,1.4vw,12px);padding:clamp(14px,3.4vw,30px);border:3px solid var(--lcd-ink,#14200a);border-radius:18px;box-shadow:inset 0 0 0 5px var(--lcd,#a9cd2c),inset 0 0 0 8px var(--lcd-off,rgba(20,32,10,.085)),0 18px 50px rgba(0,0,0,.18);width:min(94vw,760px)}
+.kk-loader.kk-lcd .kkl-row{display:grid;grid-template-columns:repeat(16,1fr);gap:clamp(2px,.7vw,6px)}
+.kk-loader.kk-lcd .kkl-row b{display:grid;place-items:center;aspect-ratio:5/8;background:var(--lcd-off,rgba(20,32,10,.085));border-radius:3px;font-weight:800;font-size:clamp(15px,4.7vw,40px);line-height:1;color:transparent;text-shadow:1px 1px 0 var(--lcd-off,rgba(20,32,10,.12))}
+.kk-loader.kk-lcd .kkl-row b.cur{animation:kkl-blink .8s steps(1) infinite}
+.kk-loader.kk-lcd .kkl-row b.on,.kk-loader.kk-lcd .kkl-row b.cur{color:var(--lcd-ink,#14200a)}
+.kk-loader.kk-lcd .kkl-cap{font-size:clamp(11px,2vw,13px);letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.kk-loader.kk-lcd.kk-out .kkl-top{transform:translateY(-101%)}
+.kk-loader.kk-lcd.kk-out .kkl-bot{transform:translateY(101%)}
+
+.kk-loader .kkl-role,.kk-loader .kkl-cap{text-wrap:balance}
+/* the page behind waits (animations paused) until the curtain opens, so its entrance is seen */
+html.kk-load:not(.kk-go) body > :not(.kk-loader),html.kk-load:not(.kk-go) body > :not(.kk-loader) *,html.kk-load:not(.kk-go) body > :not(.kk-loader) *::before,html.kk-load:not(.kk-go) body > :not(.kk-loader) *::after{animation-play-state:paused!important}
+@media (max-width:480px){.kk-loader.kk-mid .kkl-role{letter-spacing:.14em;font-size:11.5px}.kk-loader.kk-mid .kkl-kicker{letter-spacing:.24em}}
+@media (prefers-reduced-motion:reduce){.kk-load .kk-loader{display:none}.kk-load{overflow:auto}}

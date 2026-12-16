@@ -1,8 +1,7 @@
 /* the design choice link: Midnight or LCD */
 .design-switch{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font:600 14px/1 system-ui,"Segoe UI",sans-serif;color:inherit;text-decoration:none;border:2px solid currentColor;white-space:nowrap}
 .design-switch:hover{text-decoration:underline}
-@view-transition{navigation:auto}
-@media (prefers-reduced-motion:reduce){@view-transition{navigation:none}}
+/* (page cross-fade lives at the bottom of this file) */
 .design-switch--top{min-height:40px;padding:0 12px}
 @media (max-width:759px){.design-switch--top{display:none}}
 .foot .design-switch{color:inherit}
@@ -51,7 +50,7 @@ html[data-design="midnight"] .where .stack{margin-top:10px;font-size:13.5px;colo
 
 /* ---- feeling fast: pages cross-fade, pictures fade in, small notices ---- */
 @view-transition{navigation:auto}
-::view-transition-old(root),::view-transition-new(root){animation-duration:.22s;animation-timing-function:ease-out}
+html:not([data-design="lcd"])::view-transition-old(root),html:not([data-design="lcd"])::view-transition-new(root){animation-duration:.22s;animation-timing-function:ease-out}
 @keyframes kk-shimmer{to{background-position:-200% 0}}
 @keyframes kk-in{from{opacity:0}to{opacity:1}}
 img.kk-wait{background:linear-gradient(100deg,rgba(128,128,128,.10) 30%,rgba(128,128,128,.24) 50%,rgba(128,128,128,.10) 70%) 0 0/200% 100%;animation:kk-shimmer 1.3s linear infinite}

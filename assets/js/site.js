@@ -62,6 +62,7 @@
     const a = link(e);
     if (!a || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || a.target || a.hasAttribute('download') || a.origin !== location.origin || (a.pathname === location.pathname && a.hash)) return;
     barTimer = setTimeout(() => {
+      if (e.defaultPrevented) return;            // another script (the design switch) handled the click
       bar = bar || Object.assign(document.createElement('i'), { className: 'kk-bar' });
       bar.className = 'kk-bar'; document.body.append(bar); void bar.offsetWidth; bar.classList.add('go');
       setTimeout(() => bar.remove(), 8000);
