@@ -3,17 +3,17 @@
 > Full-stack developer, founder and robotics teacher from Imaduwa, Sri Lanka, taking products from first idea to live on the internet.
 
 ## Pages
-- [About](https://kavishka.getminutepage.com/about/)
-- [Projects](https://kavishka.getminutepage.com/projects/)
-- [CV (PDF)](https://kavishka.getminutepage.com/assets/Kavishka_Kalhara_CV.pdf)
-- [Contact](https://kavishka.getminutepage.com/contact/)
+- [About](https://me.englishgenius.lk/about/)
+- [Projects](https://me.englishgenius.lk/projects/)
+- [CV (PDF)](https://me.englishgenius.lk/assets/Kavishka_Kalhara_CV.pdf)
+- [Contact](https://me.englishgenius.lk/contact/)
 
 ## Projects
-- [English Genius](https://kavishka.getminutepage.com/projects/english-genius/): Offline-first, gamified English learning for Grade 1 to A/L students. Live site: https://englishgenius.lk
-- [MinutePage](https://kavishka.getminutepage.com/projects/minute-page/): Rapid web design, deployment and hosting for businesses and institutes. Live site: https://getminutepage.com
-- [CampusFlow](https://kavishka.getminutepage.com/projects/campusflow/): Automatic school timetables and attendance for Sri Lankan schools. Live site: https://campusflow.cc
-- [Kavi Tyre Trading](https://kavishka.getminutepage.com/projects/kavi-tyre-trading/): Tyre finder, point-of-sale and QR membership system for one shop in Imaduwa. Live site: https://kavityretrading.lk
-- [EnerFab](https://kavishka.getminutepage.com/projects/enerfab/): Corporate website for a Sri Lankan biomass and green engineering company. Live site: https://enerfab.lk
+- [English Genius](https://me.englishgenius.lk/projects/english-genius/): Offline-first, gamified English learning for Grade 1 to A/L students. Live site: https://englishgenius.lk
+- [MinutePage](https://me.englishgenius.lk/projects/minute-page/): Rapid web design, deployment and hosting for businesses and institutes. Live site: https://getminutepage.com
+- [CampusFlow](https://me.englishgenius.lk/projects/campusflow/): Automatic school timetables and attendance for Sri Lankan schools. Live site: https://campusflow.cc
+- [Kavi Tyre Trading](https://me.englishgenius.lk/projects/kavi-tyre-trading/): Tyre finder, point-of-sale and QR membership system for one shop in Imaduwa. Live site: https://kavityretrading.lk
+- [EnerFab](https://me.englishgenius.lk/projects/enerfab/): Corporate website for a Sri Lankan biomass and green engineering company. Live site: https://enerfab.lk
 
 ## Contact
 - Email: wvkavishka@gmail.com
